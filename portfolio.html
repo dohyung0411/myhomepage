@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>포트폴리오 | 김도형</title>
+  <link rel="icon" href="images/profile.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip button" href="#main">본문 바로가기</a>
+  <header class="top">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="김도형 홈페이지"><img src="images/profile.jpg" width="34" height="34" alt="">김도형</a>
+      <nav aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="about.html">자기소개</a>
+      <a href="portfolio.html" aria-current="page">포트폴리오</a>
+      <a href="experience.html">경험</a>
+      <a href="contact.html">연락처</a>
+      </nav>
+      <button id="theme-toggle" type="button">어두운 모드</button>
+    </div>
+  </header>
+  <main class="wrap page" id="main">
+    <header class="page-head">
+      
+      <h1>포트폴리오</h1>
+      <p class="lead">웹 실습과 전공 프로젝트를 모았습니다.</p>
+    </header>
+    <section aria-labelledby="labs">
+      <div class="section-head"><h2 id="labs">인터넷활용 실습</h2></div>
+      <ol class="cards">
+        <li class="card">
+          <span class="eyebrow">실습 01 · 예비</span>
+          <h3>성적 계산기</h3>
+          <p>점수 세 개를 입력해 평균과 등급을 계산합니다.</p>
+          <a href="grade.html" aria-label="성적 계산기 실습 열기">실습 열기</a>
+        </li>
+        <li class="card">
+          <span class="eyebrow">실습 02 · 예비</span>
+          <h3>구구단 출력기</h3>
+          <p>선택한 단의 계산 결과를 반복문으로 출력합니다.</p>
+          <a href="gugudan.html" aria-label="구구단 출력기 실습 열기">실습 열기</a>
+        </li>
+        <li class="card">
+          <span class="eyebrow">실습 03</span>
+          <h3>스타일 변환기</h3>
+          <p>버튼을 눌러 문장의 색상, 크기, 배경과 표시 상태를 바꿉니다.</p>
+          <a href="dom_style.html" aria-label="스타일 변환기 실습 열기">실습 열기</a>
+        </li>
+        <li class="card">
+          <span class="eyebrow">실습 04</span>
+          <h3>댓글 추가·삭제</h3>
+          <p>댓글을 추가하고, 목록에서 댓글을 눌러 삭제합니다.</p>
+          <a href="dom_list.html" aria-label="댓글 추가·삭제 실습 열기">실습 열기</a>
+        </li>
+        <li class="card">
+          <span class="eyebrow">실습 05</span>
+          <h3>스마트 피자 주문서</h3>
+          <p>메뉴와 수량을 선택해 합계를 계산하고 주문서를 검사합니다.</p>
+          <a href="event_order.html" aria-label="스마트 피자 주문서 실습 열기">실습 열기</a>
+        </li>
+        <li class="card">
+          <span class="eyebrow">실습 06</span>
+          <h3>키보드 자동차</h3>
+          <p>방향키 또는 화면 버튼으로 자동차를 움직입니다.</p>
+          <a href="event_car.html" aria-label="키보드 자동차 실습 열기">실습 열기</a>
+        </li>
+      </ol>
+    </section>
+    <section class="subsection" aria-labelledby="projects">
+      <h2 id="projects">전공 프로젝트</h2>
+      <article class="card">
+        <h3>키오스크 길잡이</h3>
+        <p>카메라로 키오스크 화면을 인식하고 사용자가 다음에 누를 버튼을 음성으로 안내하는 팀 프로젝트입니다.</p>
+        <a href="experience.html#kiosk">프로젝트 경험 보기</a>
+      </article>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>김도형 · 광운대학교 소프트웨어학부</span><span>인터넷활용 포트폴리오</span></div>
+  </footer>
+</body>
+</html>

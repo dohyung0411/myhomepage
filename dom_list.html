@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>댓글 추가·삭제 | 김도형</title>
+  <link rel="icon" href="images/profile.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="labs/dom_list.js" defer></script>
+</head>
+<body>
+  <a class="skip button" href="#main">본문 바로가기</a>
+  <header class="top">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="김도형 홈페이지"><img src="images/profile.jpg" width="34" height="34" alt="">김도형</a>
+      <nav aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="about.html">자기소개</a>
+      <a href="portfolio.html">포트폴리오</a>
+      <a href="experience.html">경험</a>
+      <a href="contact.html">연락처</a>
+      </nav>
+      <button id="theme-toggle" type="button">어두운 모드</button>
+    </div>
+  </header>
+  <main class="wrap page" id="main">
+    <header class="page-head">
+      <p class="eyebrow">실습 04</p>
+      <h1>댓글 추가·삭제</h1>
+      <p class="lead">댓글을 추가한 뒤 목록에서 해당 댓글을 클릭하면 삭제할 수 있습니다.</p>
+    </header>
+    <div class="panel stack">
+      <div class="controls"><button id="add-comment" class="primary" type="button">댓글 추가</button></div>
+      <h2>댓글 목록</h2>
+      <p class="status" id="comment-status" role="status"></p>
+      <ul class="comments" id="commentList"></ul>
+    </div>
+    <div class="actions"><a href="portfolio.html#labs" class="button">실습 목록으로</a></div>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>김도형 · 광운대학교 소프트웨어학부</span><span>인터넷활용 포트폴리오</span></div>
+  </footer>
+</body>
+</html>

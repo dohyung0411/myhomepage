@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>스타일 변환기 | 김도형</title>
+  <link rel="icon" href="images/profile.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="labs/dom_style.js" defer></script>
+</head>
+<body>
+  <a class="skip button" href="#main">본문 바로가기</a>
+  <header class="top">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="김도형 홈페이지"><img src="images/profile.jpg" width="34" height="34" alt="">김도형</a>
+      <nav aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="about.html">자기소개</a>
+      <a href="portfolio.html">포트폴리오</a>
+      <a href="experience.html">경험</a>
+      <a href="contact.html">연락처</a>
+      </nav>
+      <button id="theme-toggle" type="button">어두운 모드</button>
+    </div>
+  </header>
+  <main class="wrap page" id="main">
+    <header class="page-head">
+      <p class="eyebrow">실습 03</p>
+      <h1>스타일 변환기</h1>
+      <p class="lead">버튼을 눌러 문장의 스타일을 바꾸고, 원상복구로 기본 상태를 되돌려 보세요.</p>
+    </header>
+    <div class="panel stack">
+      <div id="style-stage"><p id="target">이 문장의 스타일을 바꿔보세요!</p></div>
+      <div class="controls">
+        <button id="change-color" type="button">글자색 변경</button>
+        <button id="change-size" type="button">크게 보기</button>
+        <button id="change-bg" type="button">배경 강조</button>
+        <button id="toggle-target" type="button" aria-controls="target" aria-expanded="true">숨기기</button>
+        <button id="reset-style" class="primary" type="button">원상복구</button>
+      </div>
+      <p class="status" id="style-status" role="status"></p>
+    </div>
+    <div class="actions"><a href="portfolio.html#labs" class="button">실습 목록으로</a></div>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>김도형 · 광운대학교 소프트웨어학부</span><span>인터넷활용 포트폴리오</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>스마트 피자 주문서 | 김도형</title>
+  <link rel="icon" href="images/profile.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="labs/event_order.js" defer></script>
+</head>
+<body>
+  <a class="skip button" href="#main">본문 바로가기</a>
+  <header class="top">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="김도형 홈페이지"><img src="images/profile.jpg" width="34" height="34" alt="">김도형</a>
+      <nav aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="about.html">자기소개</a>
+      <a href="portfolio.html">포트폴리오</a>
+      <a href="experience.html">경험</a>
+      <a href="contact.html">연락처</a>
+      </nav>
+      <button id="theme-toggle" type="button">어두운 모드</button>
+    </div>
+  </header>
+  <main class="wrap page" id="main">
+    <header class="page-head">
+      <p class="eyebrow">실습 05</p>
+      <h1>스마트 피자 주문서</h1>
+      <p class="lead">메뉴와 수량에 따라 총액이 바뀝니다. 실습용 주문에는 예시 주소를 입력해 주세요.</p>
+    </header>
+    <div class="panel stack">
+      <form class="stack" id="order-form" novalidate>
+        <fieldset class="menu">
+          <legend>피자 메뉴</legend>
+          <div class="menu-item"><label><input type="checkbox" class="menu-check" value="15000" data-menu="콤비네이션 피자"><span>콤비네이션 피자 · 15,000원</span></label><input aria-label="콤비네이션 피자 수량" type="number" class="menu-qty" min="1" max="99" value="1"></div>
+          <div class="menu-item"><label><input type="checkbox" class="menu-check" value="13000" data-menu="페퍼로니 피자"><span>페퍼로니 피자 · 13,000원</span></label><input aria-label="페퍼로니 피자 수량" type="number" class="menu-qty" min="1" max="99" value="1"></div>
+          <div class="menu-item"><label><input type="checkbox" class="menu-check" value="12000" data-menu="치즈 피자"><span>치즈 피자 · 12,000원</span></label><input aria-label="치즈 피자 수량" type="number" class="menu-qty" min="1" max="99" value="1"></div>
+        </fieldset>
+        <label class="field"><span>배달 주소</span><input id="address" type="text" placeholder="예시로 101동 101호" required></label>
+        <div class="order-total"><label for="total">총액</label><input id="total" value="0" readonly> 원</div>
+        <div class="controls"><button class="primary" type="submit">주문하기</button><button type="reset">초기화</button></div>
+      </form>
+      <section class="result" id="receipt" hidden>
+        <h2>실습용 주문 영수증</h2>
+        <p id="receipt-detail" class="receipt" role="status"></p>
+      </section>
+    </div>
+    <div class="actions"><a href="portfolio.html#labs" class="button">실습 목록으로</a></div>
+  </main>
+  <footer class="footer">
+    <div class="wrap"><span>김도형 · 광운대학교 소프트웨어학부</span><span>인터넷활용 포트폴리오</span></div>
+  </footer>
+</body>
+</html>
